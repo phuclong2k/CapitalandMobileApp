@@ -1,0 +1,6 @@
+/* Premium Background */
+.auth-container {
+  background: var(--neutral-50);
+  font-family: var(--font-primary);
+  position: relative;
+}
